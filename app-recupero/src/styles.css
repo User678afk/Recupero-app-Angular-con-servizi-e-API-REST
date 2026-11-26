@@ -1,1 +1,29 @@
-/* You can add global styles to this file, and also import other style files */
+/* Importazione Bootstrap 5 (richiede: npm install bootstrap) */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* Stili globali di rifinitura */
+html, body {
+  height: 100%;
+  background-color: #f8f9fa;
+  color: #212529;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Rende le card dei post più pulite e leggibili */
+.card {
+  border: none;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Migliora l'aspetto dei campi di input */
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
